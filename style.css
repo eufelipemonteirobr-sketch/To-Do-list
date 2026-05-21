@@ -1,0 +1,91 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+    font-variation-settings:
+    "wdth" 100;
+   }
+
+
+
+body {
+    background: url(/TODO-LIST/img/background.png);
+}
+.container {
+    background-color: #d1d1d1;
+    width: 500px;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 30px auto 0;
+
+}
+
+.input-task {
+    border: none;
+    border-radius: 10px;
+    width: 300px;
+    height: 40px;
+    padding-left: 10px;
+}
+.button-addTask {
+    border: none;
+    border-radius: 5px;
+    height: 40px;
+    background-color: #06580f;
+    color: #ffffff;
+    font-size: 17px;
+    padding: 0 15px;
+    float: right;
+    cursor: pointer;
+    font-weight: 700;
+}
+.button-addTask:hover {
+    opacity: 0.8;
+}
+.button-addTask:active {
+    opacity: 0.6;
+}
+.list-tasks {
+    width: 100%;
+    list-style: none;
+    margin-top: 45px;
+
+}
+.task {
+    background-color: #f2f2f2;
+    box-shadow: 1px 4px 10px rgba (0, 0, 0, 0.2);
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 15px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    cursor: pointer;
+
+}
+img {
+height: 25px;
+opacity: 0;
+transition: opacity 0.5s ease-in-out
+}
+
+.task:hover img {
+    opacity: 1;
+}
+
+.done {
+    background-color: #09c39b;
+    text-decoration: line-through;
+}
+.titulo {
+    width: 500px;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 50px auto 0;
+}
